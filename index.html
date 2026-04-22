@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Jonathan Dev</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+</head>
+<body class="bree-serif-regular">
+
+<header>
+    <nav class="navbar">
+        <div style="display: flex; align-items: center;">
+            <h1 class="logo">JD</h1>
+            <a href="#" class="nombre">Jonathan Dev</a>
+        </div>
+        <ul class="navlinks">
+            <li><a href="#sobre">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="sobre" class="intro">
+        <div class="intro-text">
+            <h1>Soy <strong>Jonathan</strong></h1>
+            <h2>Estudiante de Ingeniería en Informática</h2>
+            <p>Me apasiona la programación y el desarrollo de soluciones creativas.</p>
+            <blockquote>"El código es el lenguaje del futuro."</blockquote>
+        </div>
+        <div class="hero-img">
+            <img src="img/foto.jpg" alt="Foto Jonathan">
+        </div>
+    </section>
+
+    <section id="habilidades" class="habilidades">
+    <h2 class="titulo">Habilidades</h2>
+    
+    <div class="contenedor-habilidades">
+        <h3 class="subtitulo-habilidades">Conocimientos Técnicos</h3>
+
+        <div class="habilidad-caja">
+            <div class="habilidad-info">
+                <strong>HTML</strong>
+                <span>Principiante</span>
+            </div>
+            <div class="barra"><span class="progreso html"></span></div>
+        </div>
+
+        <div class="habilidad-caja">
+            <div class="habilidad-info">
+                <strong>Python / JS</strong>
+                <span>Principiante</span>
+            </div>
+            <div class="barra"><span class="progreso python"></span></div>
+        </div>
+
+        <div class="habilidad-caja">
+            <div class="habilidad-info">
+                <strong>CSS</strong>
+                <span>Principiante</span>
+            </div>
+            <div class="barra"><span class="progreso css"></span></div>
+        </div>
+    </div>
+</section>
+
+        <div class="contenedorDos">
+            <aside class="cajaInfo">
+                <h3>Otras habilidades</h3>
+                <ul>
+                    <li>Trabajo en equipo</li>
+                    <li>Responsabilidad y Ética</li>
+                </ul>
+            </aside>
+            <aside class="cajaInfo">
+                <h3>Mi Proceso</h3>
+                <ol>
+                    <li>Aprender conceptos</li>
+                    <li>Practicar código</li>
+                    <li>Mejorar proyectos</li>
+                </ol>
+            </aside>
+        </div>
+    </section>
+
+    <section id="proyectos" class="proyectos">
+        <h2 class="titulo">Proyectos</h2>
+        <div class="grid">
+            <article class="card">
+                <div class="top"></div>
+                <figcaption>
+                    <h3>Proyecto Web</h3>
+                    <p>Desarrollo de sitio web responsivo.</p>
+                    <a href="#">Ver detalles →</a>
+                </figcaption>
+            </article>
+
+            <article class="card">
+                <div class="top"></div>
+                <figcaption>
+                    <h3>Aplicación Móvil</h3>
+                    <p>App funcional con gestión de datos.</p>
+                    <a href="#">Ver detalles →</a>
+                </figcaption>
+            </article>
+
+            <article class="card">
+                <div class="top"></div>
+                <figcaption>
+                    <h3>Sistema Gestión</h3>
+                    <p>Software para control de inventarios.</p>
+                    <a href="#">Ver detalles →</a>
+                </figcaption>
+            </article>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <div class="titulodos">
+            <h2>Contacto</h2>
+            <p>¿Tienes un proyecto en mente? ¡Escríbeme!</p>
+        </div>
+
+        <div class="contenedor-contacto">
+            <form>
+                <div class="fila">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <select required>
+                    <option value="">Selecciona un Asunto</option>
+                    <option>Trabajo / Oferta</option>
+                    <option>Consulta Técnica</option>
+                    <option>Otros</option>
+                </select>
+                <textarea placeholder="Tu mensaje aquí..." required></textarea>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+
+            <div class="info">
+                <h3>Datos de contacto</h3>
+                <ul>
+                    <li><strong>Ubicación:</strong> Chile</li>
+                    <li><strong>Institución:</strong> INACAP</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-contenido">
+        <p>© 2026 Jonathan - Ingeniería en Informática</p>
+        <div class="redes">
+            <a href="#">LinkedIn</a>
+            <a href="https://github.com/DeKuRys" target="_blank">GitHub</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
