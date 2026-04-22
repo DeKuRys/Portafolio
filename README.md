@@ -17,7 +17,7 @@ Git & GitHub: Control de versiones con un historial de al menos 7 commits descri
 
 
 
-ómo Ejecutar el Proyecto
+Cómo Ejecutar el Proyecto
 Clona el repositorio:
 git clone https://github.com/DeKuRys/Portafolio/
 
